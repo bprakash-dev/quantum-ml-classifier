@@ -17,7 +17,7 @@ In this project, a binary credit card fraud detection task is implemented using 
 
 To evaluate the effectiveness of quantum classifiers, 2 QML approaches are used. The first uses variational quantum circuits, where quantum circuits are trained using classical optimization methods. The second approach relies on quantum kernel-based classifiers, which use quantum circuits to measure similarity between data points.In addition, a Quantum Neural Network(QNN) is implemented as an extension to demonstrate a more general quantum learning architecture that closely parallels classical neural networks Finally, we compare the performance of these quantum models with classical machine learning classifiers trained on the same reduced feature set. This comparison helps identify where quantum machine learning shows promise, as well as where it currently falls short in real-world, hardware-limited settings.
 
----
+------
 
 ## Methodology
 The project is structured into the following stages:
@@ -31,7 +31,7 @@ The project is structured into the following stages:
 
 As an optional extension, a Quantum Neural Network (QNN) is implemented to demonstrate a more general quantum learning architecture.
 
----
+-------
 
 ## Tools and Frameworks
 - Python
@@ -40,4 +40,4 @@ As an optional extension, a Quantum Neural Network (QNN) is implemented to demon
 - Scikit-learn
 - NumPy, Pandas, Matplotlib
 
----
+-------
