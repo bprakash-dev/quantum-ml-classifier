@@ -41,3 +41,5 @@ As an optional extension, a Quantum Neural Network (QNN) is implemented to demon
 - NumPy, Pandas, Matplotlib
 
 -------
+## License
+This project is licensed under the MIT License.
